@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-22",
+  "updated": "2026-11-28",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -62,6 +62,10 @@
   },
   "events": [],
   "newsletters": [
+    {
+      "label": "December 2026",
+      "url": "newsletters/2026-12-News.pdf"
+    },
     {
       "label": "November 2026",
       "url": "newsletters/2026-11-News.pdf"
