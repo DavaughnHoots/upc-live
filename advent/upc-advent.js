@@ -63,6 +63,7 @@
     return b;
   }
   function str(v) { return typeof v === "string" ? v : ""; }
+  function validMeetUrl(u) { return typeof u === "string" && /^https:\/\/([\w-]+\.)*zoom\.us\/[^\s"<>]*$/.test(u); }
 
   // ------------------------------------------------------------ styles
   function injectStyles() {
@@ -143,6 +144,11 @@
       ".upc-adv .a-week[disabled]{border-color:#999;background:#f3f3f3;cursor:default}",
       ".upc-adv .a-week[disabled] .a-wnum{color:#444}",
       ".upc-adv .a-hero{text-align:center;margin:0 0 1.2rem}",
+      ".upc-adv .a-meet{border:3px solid #0033a0;border-radius:18px;padding:1em .9em;margin:0 0 1.2em;text-align:center;background:#f2f6ff}",
+      ".upc-adv .a-meet-when{font-size:1.25em;font-weight:700;margin:0 0 .6em;color:#000}",
+      ".upc-adv .a-meet-btn{display:block;background:#0033a0;color:#fff!important;text-decoration:none;font-weight:700;font-size:1.2em;border-radius:999px;padding:.8em 1em;margin:0 auto .6em;max-width:22rem}",
+      ".upc-adv .a-meet-btn:focus{outline:3px solid #000;outline-offset:3px}",
+      ".upc-adv .a-meet-note{margin:0;color:#222}",
       ".upc-adv .a-hero .a-label{margin-bottom:.3em}",
       ".upc-adv .a-hero h2{margin-bottom:.2em}",
       ".upc-adv .a-hero p{margin:0 0 .5em;color:#222}",
@@ -249,6 +255,19 @@
     hero.appendChild(h);
     if (d.author) hero.appendChild(el("p", null, d.author));
     body.appendChild(hero);
+    // How the class meets (e.g. Zoom). Shown first so nobody thinks the study is only self-paced.
+    var m = d.meeting;
+    if (m && typeof m === "object" && (m.when || validMeetUrl(m.url))) {
+      var mb = el("div", "a-meet");
+      if (m.when) mb.appendChild(el("p", "a-meet-when", str(m.when)));
+      if (validMeetUrl(m.url)) {
+        var ma = el("a", "a-meet-btn", str(m.button) || "Join on Zoom");
+        ma.href = m.url; ma.target = "_blank"; ma.rel = "noopener";
+        mb.appendChild(ma);
+      }
+      if (m.note) mb.appendChild(el("p", "a-meet-note", str(m.note)));
+      body.appendChild(mb);
+    }
     // The big blue prayer box is the main way in: people tap it naturally.
     // It resumes the last step on this device, or starts the first open week.
     var last = state.last;

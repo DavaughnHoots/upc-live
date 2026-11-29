@@ -3,6 +3,12 @@
   "label": "2026 Adult Advent Study",
   "title": "Walking in the Way of Peace",
   "author": "Written by Pastor Allegra Hoots",
+  "meeting": {
+    "when": "We meet on Zoom every Sunday at 7:30 PM.",
+    "button": "Join on Zoom",
+    "url": "https://us02web.zoom.us/j/89520606256?pwd=RFg3MHBsTSs4Q2JJaC9LMTZlaUxFdz09",
+    "note": "You can also go through each lesson on your own, below."
+  },
   "prayer": "May God grant us the grace to practice the peace for which we pray.",
   "credit": "Scripture quotations are from the New Revised Standard Version Updated Edition, copyright 2021 National Council of Churches of Christ in the United States of America. Used by permission. All rights reserved worldwide.",
   "weeks": [
