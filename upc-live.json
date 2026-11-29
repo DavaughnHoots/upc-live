@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -36,25 +36,19 @@
     }
   ],
   "this_week": {
-    "date": "2026-11-22",
-    "title": "Christ the King Sunday",
+    "date": "2026-11-29",
+    "title": "First Sunday of Advent",
     "scripture": [
-      "Matthew 25:31-36",
-      "Matthew 25:37-40",
-      "Matthew 25:41-46"
+      "Isaiah 64:1-4",
+      "1 Corinthians 1:4-9"
     ],
     "announcements": [
       {
-        "text": "Consider reading Scripture with us daily on the church’s Facebook.",
-        "expires": "2026-11-28"
+        "text": "Adult Advent Study, Walking in the Way of Peace, begins tonight at 7:30 p.m. via Zoom. Study materials are available on the church website.",
+        "expires": "2026-12-05"
       },
       {
-        "text": "Next Sunday at 7:30 PM begins the 2026 Adult Advent Study.",
-        "expires": "2026-11-28"
-      },
-      {
-        "text": "The following Saturday, December 5, at 11:00 AM is the first Youth Advent workshop.",
-        "date": "2026-12-05",
+        "text": "The first Advent workshop will be held this coming Saturday from 11:00 a.m. to 1:30 p.m. in the Hansen Room.",
         "expires": "2026-12-05"
       }
     ],
