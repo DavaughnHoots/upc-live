@@ -263,10 +263,10 @@
     body.appendChild(hero);
     // How the class meets (e.g. Zoom). Shown first so nobody thinks the study is only self-paced.
     var m = d.meeting;
+    if (m && typeof m === "object" && m.url && !validMeetUrl(m.url) && window.console) console.warn("upc-advent: meeting url rejected (must be an https zoom.us link)");
     if (m && typeof m === "object" && (m.when || validMeetUrl(m.url))) {
       var mb = el("div", "a-meet");
       if (m.when) mb.appendChild(el("p", "a-meet-when", str(m.when)));
-      if (m.url && !validMeetUrl(m.url) && window.console) console.warn("upc-advent: meeting url rejected (must be an https zoom.us link)");
       if (validMeetUrl(m.url)) {
         var ma = el("a", "a-meet-btn", str(m.button) || "Join on Zoom");
         ma.href = m.url; ma.target = "_blank"; ma.rel = "noopener";
