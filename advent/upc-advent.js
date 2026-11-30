@@ -63,7 +63,13 @@
     return b;
   }
   function str(v) { return typeof v === "string" ? v : ""; }
-  function validMeetUrl(u) { return typeof u === "string" && /^https:\/\/([\w-]+\.)*zoom\.us\/[^\s"<>]*$/.test(u); }
+  function validMeetUrl(u) {
+    if (typeof u !== "string" || !u) return false;
+    try {
+      var x = new URL(u);
+      return x.protocol === "https:" && /(^|\.)zoom\.us$/i.test(x.hostname);
+    } catch (e) { return false; }
+  }
 
   // ------------------------------------------------------------ styles
   function injectStyles() {
@@ -260,6 +266,7 @@
     if (m && typeof m === "object" && (m.when || validMeetUrl(m.url))) {
       var mb = el("div", "a-meet");
       if (m.when) mb.appendChild(el("p", "a-meet-when", str(m.when)));
+      if (m.url && !validMeetUrl(m.url) && window.console) console.warn("upc-advent: meeting url rejected (must be an https zoom.us link)");
       if (validMeetUrl(m.url)) {
         var ma = el("a", "a-meet-btn", str(m.button) || "Join on Zoom");
         ma.href = m.url; ma.target = "_blank"; ma.rel = "noopener";
@@ -634,7 +641,9 @@
         if (!pick) return null;
         var mc = el("div", "a-key");
         mc.appendChild(el("h3", null, "My act of peace this week"));
-        mc.appendChild(el("p", null, pick));
+        // The reader's own words: shown on screen, never read aloud.
+        var mp = el("p", "a-mine", pick); mp.setAttribute("data-noread", "1");
+        mc.appendChild(mp);
         return mc;
       }
       case "end": {
@@ -716,7 +725,8 @@
       list.appendChild(el("p", "a-label", str(w.number) + ": " + str(w.title)));
       items.forEach(function (it) {
         list.appendChild(el("h3", null, it[0]));
-        list.appendChild(el("p", null, it[1]));
+        var np = el("p", "a-mine", it[1]); np.setAttribute("data-noread", "1");
+        list.appendChild(np);
       });
     });
     if (!any) list.appendChild(el("p", null, "You have not written any notes yet. Your notes will appear here."));
