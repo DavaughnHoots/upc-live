@@ -565,7 +565,7 @@
       }
       case "circles": {
         var cw = el("div");
-        cw.appendChild(this.rings((b.items || []).length));
+        if (b.rings !== false) cw.appendChild(this.rings((b.items || []).length));
         (b.items || []).forEach(function (it, i) {
           var c = button("a-circle", null);
           c.setAttribute("aria-expanded", "false");
@@ -640,7 +640,7 @@
         var pick = this.pickText(b.id);
         if (!pick) return null;
         var mc = el("div", "a-key");
-        mc.appendChild(el("h3", null, "My act of peace this week"));
+        mc.appendChild(el("h3", null, str(b.label) || "My act of peace this week"));
         // The reader's own words: shown on screen, never read aloud.
         var mp = el("p", "a-mine", pick); mp.setAttribute("data-noread", "1");
         mc.appendChild(mp);
@@ -717,7 +717,7 @@
               if (state.notes[it.id]) items.push([b.t === "circles" ? str(it.name) + ": " + str(it.q) : str(it.q), state.notes[it.id]]);
             });
           }
-          if (b.t === "choose" && self.pickText(b.id)) items.push(["My act of peace this week", self.pickText(b.id)]);
+          if (b.t === "choose" && self.pickText(b.id)) items.push([str(b.label) || "My act of peace this week", self.pickText(b.id)]);
         });
       });
       if (!items.length) return;
