@@ -345,20 +345,1021 @@
     {
       "id": "w2",
       "number": "Week Two",
+      "title": "Peace Within Ourselves",
       "when": "Sunday, December 6, 7:30 PM",
-      "steps": []
+      "steps": [
+        {
+          "title": "Welcome",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "Peace within ourselves"
+            },
+            {
+              "t": "p",
+              "text": "This week we explore how the peace of Christ meets us in the midst of worry, fear, anxiety, disappointment, and uncertainty."
+            },
+            {
+              "t": "p",
+              "text": "We ask how we can learn to entrust ourselves more fully to God."
+            },
+            {
+              "t": "howto"
+            }
+          ]
+        },
+        {
+          "title": "Our Scripture",
+          "label": "Philippians 4:4-7",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Philippians 4:4-7",
+              "verses": [
+                {
+                  "v": "4",
+                  "text": "Rejoice in the Lord always; again I will say, Rejoice."
+                },
+                {
+                  "v": "5",
+                  "text": "Let your gentleness be known to everyone. The Lord is near."
+                },
+                {
+                  "v": "6",
+                  "text": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God."
+                },
+                {
+                  "v": "7",
+                  "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Tap Next when done."
+            }
+          ]
+        },
+        {
+          "title": "Opening Reflection",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "What are some of the things that most often disturb your inner peace?"
+            },
+            {
+              "t": "note",
+              "id": "w2-opening",
+              "prompt": "Write a few words, or just think about it."
+            }
+          ]
+        },
+        {
+          "title": "Peace Does Not Mean the Absence of Trouble",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "In the world you face persecution. But take courage; I have conquered the world!",
+              "ref": "John 16:33"
+            },
+            {
+              "t": "read",
+              "ref": "John 16:33",
+              "verses": [
+                {
+                  "v": "33",
+                  "text": "I have said this to you so that in me you may have peace. In the world you face persecution, but take courage: I have conquered the world!”"
+                }
+              ]
+            },
+            {
+              "t": "expand",
+              "title": "Key Thought",
+              "text": "Jesus does not promise us lives without trouble. The peace Christ gives us is a peace that can sustain us in the midst of trouble. We can experience grief and still know God’s peace. We can face uncertainty and still trust God. We can have unanswered questions and still rest in God’s care."
+            }
+          ]
+        },
+        {
+          "title": "Talk About It",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tap a question to think about it and write your answer."
+            },
+            {
+              "t": "questions",
+              "items": [
+                {
+                  "id": "w2-d1",
+                  "q": "What is the difference between having peace and having no problems?"
+                },
+                {
+                  "id": "w2-d2",
+                  "q": "Why do we sometimes allow circumstances to determine whether we are at peace?"
+                },
+                {
+                  "id": "w2-d3",
+                  "q": "What helps us remember that Christ is with us when life is difficult?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "We Can Bring Our Anxieties to God",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Philippians 4:4-7",
+              "verses": [
+                {
+                  "v": "4",
+                  "text": "Rejoice in the Lord always; again I will say, Rejoice."
+                },
+                {
+                  "v": "5",
+                  "text": "Let your gentleness be known to everyone. The Lord is near."
+                },
+                {
+                  "v": "6",
+                  "text": "Do not be anxious about anything, but in everything by prayer and supplication with thanksgiving let your requests be made known to God."
+                },
+                {
+                  "v": "7",
+                  "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Paul does not simply tell us, “Do not worry.”"
+            },
+            {
+              "t": "p",
+              "text": "He points us toward something we can do: pray, bring our requests to God, give thanks, and trust God with what we cannot control."
+            }
+          ]
+        },
+        {
+          "title": "Look Inward",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "What am I carrying today that God never intended for me to carry alone?"
+            },
+            {
+              "t": "note",
+              "id": "w2-carry",
+              "prompt": "Your private thoughts."
+            }
+          ]
+        },
+        {
+          "title": "Peace Requires Trust",
+          "label": "Part 3",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "Those of steadfast mind you keep in peace, in peace because they trust in you.",
+              "ref": "Isaiah 26:3"
+            },
+            {
+              "t": "read",
+              "ref": "Isaiah 26:3-4",
+              "verses": [
+                {
+                  "v": "3",
+                  "text": "Those of steadfast mind you keep in peace, in peace because they trust in you."
+                },
+                {
+                  "v": "4",
+                  "text": "Trust in the Lord forever, for in the Lord God you have an everlasting rock."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Trust does not mean that we know how everything will work out. Trust means that we know in whom we have placed our hope."
+            },
+            {
+              "t": "p",
+              "text": "What would change if, instead of asking, “How am I going to handle all of this?” I prayed:"
+            },
+            {
+              "t": "prayer",
+              "text": "Lord, help me trust You with what I cannot control."
+            }
+          ]
+        },
+        {
+          "title": "An Examination of the Heart",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "What is disturbing my peace? Tap each one."
+            },
+            {
+              "t": "circles",
+              "rings": false,
+              "items": [
+                {
+                  "id": "w2-c1",
+                  "name": "Fear",
+                  "q": "What am I afraid might happen?"
+                },
+                {
+                  "id": "w2-c2",
+                  "name": "Worry",
+                  "q": "What situation am I repeatedly turning over in my mind?"
+                },
+                {
+                  "id": "w2-c3",
+                  "name": "Resentment",
+                  "q": "What am I holding onto that may be disturbing my peace?"
+                },
+                {
+                  "id": "w2-c4",
+                  "name": "Control",
+                  "q": "What am I trying to control that I need to entrust to God?"
+                }
+              ]
+            },
+            {
+              "t": "small",
+              "text": "You do not have to share what you write. This is between you and God unless you choose otherwise."
+            }
+          ]
+        },
+        {
+          "title": "Walking It Out",
+          "label": "This Week’s Advent Practice",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Choose one intentional practice of peace this week."
+            },
+            {
+              "t": "choose",
+              "id": "w2-practice",
+              "label": "My practice of peace this week",
+              "options": [
+                "Begin each morning with prayer before turning to worry",
+                "Take one persistent concern to God each day",
+                "Spend several minutes each day in quiet with God",
+                "Practice gratitude when anxiety begins to rise",
+                "Release something that is beyond my control",
+                "Memorize or meditate upon Philippians 4:6-7"
+              ],
+              "other": "Take another step toward peace"
+            }
+          ]
+        },
+        {
+          "title": "At the End of the Week",
+          "blocks": [
+            {
+              "t": "mychoice",
+              "id": "w2-practice",
+              "label": "My practice of peace this week"
+            },
+            {
+              "t": "big",
+              "text": "What did trusting God require of me?"
+            },
+            {
+              "t": "note",
+              "id": "w2-end",
+              "prompt": "Come back later this week and write here."
+            },
+            {
+              "t": "expand",
+              "title": "Remember",
+              "text": "The question is not, Did all of my problems disappear? The question is, Did I entrust them more fully to God?"
+            }
+          ]
+        },
+        {
+          "title": "Closing",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+              "ref": "Philippians 4:7"
+            },
+            {
+              "t": "prayer",
+              "text": "May God grant us the grace to practice the peace for which we pray."
+            },
+            {
+              "t": "p",
+              "text": "Amen."
+            },
+            {
+              "t": "end"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "w3",
       "number": "Week Three",
+      "title": "Peace With Others",
       "when": "Sunday, December 13, 7:30 PM",
-      "steps": []
+      "steps": [
+        {
+          "title": "Welcome",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "Peace with others"
+            },
+            {
+              "t": "p",
+              "text": "This week we consider how followers of Jesus practice peace in their relationships."
+            },
+            {
+              "t": "p",
+              "text": "We think especially of times when there has been disagreement, hurt, misunderstanding, or conflict."
+            },
+            {
+              "t": "howto"
+            }
+          ]
+        },
+        {
+          "title": "Our Scripture",
+          "label": "Romans 12:14-21",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Romans 12:14-21",
+              "verses": [
+                {
+                  "v": "14",
+                  "text": "Bless those who persecute you; bless and do not curse them."
+                },
+                {
+                  "v": "15",
+                  "text": "Rejoice with those who rejoice; weep with those who weep."
+                },
+                {
+                  "v": "16",
+                  "text": "Live in harmony with one another; do not be arrogant, but associate with the lowly; do not claim to be wiser than you are."
+                },
+                {
+                  "v": "17",
+                  "text": "Do not repay anyone evil for evil, but take thought for what is noble in the sight of all."
+                },
+                {
+                  "v": "18",
+                  "text": "If it is possible, so far as it depends on you, live peaceably with all."
+                },
+                {
+                  "v": "19",
+                  "text": "Beloved, never avenge yourselves, but leave room for the wrath of God, for it is written, “Vengeance is mine; I will repay, says the Lord.”"
+                },
+                {
+                  "v": "20",
+                  "text": "Instead, “if your enemies are hungry, feed them; if they are thirsty, give them something to drink, for by doing this you will heap burning coals on their heads.”"
+                },
+                {
+                  "v": "21",
+                  "text": "Do not be overcome by evil, but overcome evil with good."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Tap Next when done."
+            }
+          ]
+        },
+        {
+          "title": "Opening Reflection",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "Which is harder: wanting peace or actually doing what peace requires?"
+            },
+            {
+              "t": "note",
+              "id": "w3-opening",
+              "prompt": "Write a few words, or just think about it."
+            }
+          ]
+        },
+        {
+          "title": "Peace Begins With How We Treat One Another",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "Above all, clothe yourselves with love, which binds everything together in perfect harmony.",
+              "ref": "Colossians 3:14"
+            },
+            {
+              "t": "read",
+              "ref": "Colossians 3:12-15",
+              "verses": [
+                {
+                  "v": "12",
+                  "text": "Therefore, as God’s chosen ones, holy and beloved, clothe yourselves with compassion, kindness, humility, meekness, and patience."
+                },
+                {
+                  "v": "13",
+                  "text": "Bear with one another and, if anyone has a complaint against another, forgive each other; just as the Lord has forgiven you, so you also must forgive."
+                },
+                {
+                  "v": "14",
+                  "text": "Above all, clothe yourselves with love, which binds everything together in perfect harmony."
+                },
+                {
+                  "v": "15",
+                  "text": "And let the peace of Christ rule in your hearts, to which indeed you were called in one body. And be thankful."
+                }
+              ]
+            },
+            {
+              "t": "expand",
+              "title": "Key Thought",
+              "text": "Christian peace is not simply avoiding arguments. It affects how we speak, listen, forgive, respond, and treat one another. Sometimes practicing peace requires us to listen when we would rather speak, forgive when we have been hurt, apologize when we have caused hurt, speak truth without being hurtful, and refuse to return anger for anger."
+            }
+          ]
+        },
+        {
+          "title": "Talk About It",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tap a question to think about it and write your answer."
+            },
+            {
+              "t": "questions",
+              "items": [
+                {
+                  "id": "w3-d1",
+                  "q": "Why can peace be difficult when we believe that we are right?"
+                },
+                {
+                  "id": "w3-d2",
+                  "q": "What is the difference between keeping quiet and making peace?"
+                },
+                {
+                  "id": "w3-d3",
+                  "q": "How can listening become an act of peace?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Peace Does Not Mean Avoiding Difficult Truths",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Ephesians 4:25-32",
+              "verses": [
+                {
+                  "v": "25",
+                  "text": "So then, putting away falsehood, let each of you speak the truth with your neighbor, for we are members of one another."
+                },
+                {
+                  "v": "26",
+                  "text": "Be angry but do not sin; do not let the sun go down on your anger,"
+                },
+                {
+                  "v": "27",
+                  "text": "and do not make room for the devil."
+                },
+                {
+                  "v": "28",
+                  "text": "Those who steal must give up stealing; rather, let them labor, doing good work with their own hands, so as to have something to share with the needy."
+                },
+                {
+                  "v": "29",
+                  "text": "Let no evil talk come out of your mouths but only what is good for building up, as there is need, so that your words may give grace to those who hear."
+                },
+                {
+                  "v": "30",
+                  "text": "And do not grieve the Holy Spirit of God, with which you were marked with a seal for the day of redemption."
+                },
+                {
+                  "v": "31",
+                  "text": "Put away from you all bitterness and wrath and anger and wrangling and slander, together with all malice."
+                },
+                {
+                  "v": "32",
+                  "text": "Be kind to one another, tenderhearted, forgiving one another, as God in Christ has forgiven you."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "There is a difference between peace and avoidance, forgiveness and pretending nothing happened, speaking truth and attacking someone, and disagreement and disrespect."
+            }
+          ]
+        },
+        {
+          "title": "Look Inward",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "Can we disagree with someone and still treat that person as one who is loved by God?"
+            },
+            {
+              "t": "note",
+              "id": "w3-disagree",
+              "prompt": "Your private thoughts."
+            }
+          ]
+        },
+        {
+          "title": "Peace Begins With What Depends on Me",
+          "label": "Part 3",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "If it is possible, so far as it depends on you, live peaceably with all.",
+              "ref": "Romans 12:18"
+            },
+            {
+              "t": "p",
+              "text": "We cannot control another person’s words, choices, attitude, or response. But we can ask:"
+            },
+            {
+              "t": "prayer",
+              "text": "Lord, what part of this belongs to me?"
+            },
+            {
+              "t": "p",
+              "text": "Is there something I need to say? Something I need to stop saying? Something I need to forgive? Something for which I need to apologize?"
+            }
+          ]
+        },
+        {
+          "title": "What Depends on Me",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tap each one."
+            },
+            {
+              "t": "circles",
+              "rings": false,
+              "items": [
+                {
+                  "id": "w3-c1",
+                  "name": "Someone I Need to Hear",
+                  "q": "Have I been listening, or merely waiting for my turn to speak?"
+                },
+                {
+                  "id": "w3-c2",
+                  "name": "Someone I Need to Forgive",
+                  "q": "What am I still carrying?"
+                },
+                {
+                  "id": "w3-c3",
+                  "name": "Someone From Whom I Need Forgiveness",
+                  "q": "Is there an apology I have avoided?"
+                },
+                {
+                  "id": "w3-c4",
+                  "name": "Someone With Whom I Disagree",
+                  "q": "Am I treating that person with the love and dignity Christ requires?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Walking It Out",
+          "label": "This Week’s Advent Practice",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Choose one intentional practice of peace this week."
+            },
+            {
+              "t": "choose",
+              "id": "w3-practice",
+              "label": "My practice of peace this week",
+              "options": [
+                "Listen without interrupting",
+                "Apologize without making excuses",
+                "Forgive someone I have been holding in resentment",
+                "Speak honestly but kindly",
+                "Refuse to participate in unnecessary conflict",
+                "Pray sincerely for someone with whom I disagree",
+                "Reach out to someone from whom I have become distant"
+              ],
+              "other": "Take another step toward peace"
+            }
+          ]
+        },
+        {
+          "title": "At the End of the Week",
+          "blocks": [
+            {
+              "t": "mychoice",
+              "id": "w3-practice",
+              "label": "My practice of peace this week"
+            },
+            {
+              "t": "big",
+              "text": "What did making peace require of me?"
+            },
+            {
+              "t": "note",
+              "id": "w3-end",
+              "prompt": "Come back later this week and write here."
+            },
+            {
+              "t": "expand",
+              "title": "Remember",
+              "text": "The question is not, Did everybody agree with me? The question is, Did I behave as a follower of Jesus Christ?"
+            }
+          ]
+        },
+        {
+          "title": "Closing",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "If it is possible, so far as it depends on you, live peaceably with all.",
+              "ref": "Romans 12:18"
+            },
+            {
+              "t": "prayer",
+              "text": "May God grant us the grace to practice the peace for which we pray."
+            },
+            {
+              "t": "p",
+              "text": "Amen."
+            },
+            {
+              "t": "end"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "w4",
       "number": "Week Four",
+      "title": "Peace in the World",
       "when": "Sunday, December 20, 7:30 PM",
-      "steps": []
+      "steps": [
+        {
+          "title": "Welcome",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "Peace in the world"
+            },
+            {
+              "t": "p",
+              "text": "This week we consider what it means for Christians to become peacemakers."
+            },
+            {
+              "t": "p",
+              "text": "Our world is marked by division, injustice, hostility, suffering, and conflict."
+            },
+            {
+              "t": "howto"
+            }
+          ]
+        },
+        {
+          "title": "Our Scripture",
+          "label": "Matthew 5:1-12",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Matthew 5:1-12",
+              "verses": [
+                {
+                  "v": "1",
+                  "text": "When Jesus saw the crowds, he went up the mountain, and after he sat down, his disciples came to him."
+                },
+                {
+                  "v": "2",
+                  "text": "And he began to speak and taught them, saying:"
+                },
+                {
+                  "v": "3",
+                  "text": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven."
+                },
+                {
+                  "v": "4",
+                  "text": "“Blessed are those who mourn, for they will be comforted."
+                },
+                {
+                  "v": "5",
+                  "text": "“Blessed are the meek, for they will inherit the earth."
+                },
+                {
+                  "v": "6",
+                  "text": "“Blessed are those who hunger and thirst for righteousness, for they will be filled."
+                },
+                {
+                  "v": "7",
+                  "text": "“Blessed are the merciful, for they will receive mercy."
+                },
+                {
+                  "v": "8",
+                  "text": "“Blessed are the pure in heart, for they will see God."
+                },
+                {
+                  "v": "9",
+                  "text": "“Blessed are the peacemakers, for they will be called children of God."
+                },
+                {
+                  "v": "10",
+                  "text": "“Blessed are those who are persecuted for the sake of righteousness, for theirs is the kingdom of heaven."
+                },
+                {
+                  "v": "11",
+                  "text": "“Blessed are you when people revile you and persecute you and utter all kinds of evil against you falsely on my account."
+                },
+                {
+                  "v": "12",
+                  "text": "Rejoice and be glad, for your reward is great in heaven, for in the same way they persecuted the prophets who were before you."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Tap Next when done."
+            }
+          ]
+        },
+        {
+          "title": "Opening Reflection",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "When we pray for peace in the world, what are we actually asking God to do?"
+            },
+            {
+              "t": "note",
+              "id": "w4-opening",
+              "prompt": "Write a few words, or just think about it."
+            }
+          ]
+        },
+        {
+          "title": "Jesus Calls Us Peacemakers",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "Blessed are the peacemakers, for they will be called children of God.",
+              "ref": "Matthew 5:9"
+            },
+            {
+              "t": "expand",
+              "title": "Key Thought",
+              "text": "Jesus does not say, “Blessed are the people who like peace.” He says, “Blessed are the peacemakers.” A peacemaker does more than wish that conflict would disappear. A peacemaker becomes willing to participate in the work of reconciliation, justice, mercy, truth, and love."
+            }
+          ]
+        },
+        {
+          "title": "Talk About It",
+          "label": "Part 1",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tap a question to think about it and write your answer."
+            },
+            {
+              "t": "questions",
+              "items": [
+                {
+                  "id": "w4-d1",
+                  "q": "What is the difference between loving peace and making peace?"
+                },
+                {
+                  "id": "w4-d2",
+                  "q": "Why does peacemaking sometimes require courage?"
+                },
+                {
+                  "id": "w4-d3",
+                  "q": "Where do we see a need for peacemakers today?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "God’s Peace Includes Justice",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Isaiah 32:16-18",
+              "verses": [
+                {
+                  "v": "16",
+                  "text": "Then justice will dwell in the wilderness and righteousness abide in the fruitful field."
+                },
+                {
+                  "v": "17",
+                  "text": "The effect of righteousness will be peace, and the result of righteousness, quietness and trust forever."
+                },
+                {
+                  "v": "18",
+                  "text": "My people will abide in a peaceful habitation, in secure dwellings, and in quiet resting places."
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "Biblical peace is more than quiet. Each card looks like peace. Tap it to see what is missing."
+            },
+            {
+              "t": "reveal",
+              "items": [
+                {
+                  "front": "Quiet",
+                  "back": "where people are afraid to speak"
+                },
+                {
+                  "front": "Order",
+                  "back": "where people are treated unjustly"
+                },
+                {
+                  "front": "Comfort for some",
+                  "back": "while others suffer"
+                },
+                {
+                  "front": "An absence of open conflict",
+                  "back": "without true reconciliation"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Look Inward",
+          "label": "Part 2",
+          "blocks": [
+            {
+              "t": "big",
+              "text": "What kind of peace are we praying for when we pray, “Peace on earth”?"
+            },
+            {
+              "t": "note",
+              "id": "w4-praying",
+              "prompt": "Your private thoughts."
+            }
+          ]
+        },
+        {
+          "title": "Peacemaking Begins Where We Are",
+          "label": "Part 3",
+          "blocks": [
+            {
+              "t": "read",
+              "ref": "Micah 6:8",
+              "verses": [
+                {
+                  "v": "8",
+                  "text": "He has told you, O mortal, what is good, and what does the Lord require of you but to do justice and to love kindness and to walk humbly with your God?"
+                }
+              ]
+            },
+            {
+              "t": "p",
+              "text": "We may look at the problems of the world and wonder: What can one person possibly do?"
+            },
+            {
+              "t": "p",
+              "text": "Perhaps the better question is:"
+            },
+            {
+              "t": "prayer",
+              "text": "Lord, what are You calling me to do where You have placed me?"
+            },
+            {
+              "t": "expand",
+              "title": "What we can do",
+              "text": "We may not be able to bring peace to the entire world. But we can refuse to add hatred to it. We can seek justice. We can love mercy. We can listen. We can speak truth. We can pray. And we can follow Jesus."
+            }
+          ]
+        },
+        {
+          "title": "Peacemaking Where I Am",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Tap each circle."
+            },
+            {
+              "t": "circles",
+              "items": [
+                {
+                  "id": "w4-c1",
+                  "name": "My Home and Family",
+                  "q": "How can I become a greater presence for peace?"
+                },
+                {
+                  "id": "w4-c2",
+                  "name": "My Church",
+                  "q": "How can I help create a community marked by grace, truth, love, and reconciliation?"
+                },
+                {
+                  "id": "w4-c3",
+                  "name": "My Community",
+                  "q": "Where do I see division, suffering, injustice, or need?"
+                },
+                {
+                  "id": "w4-c4",
+                  "name": "Our World",
+                  "q": "For whom or what situation is God calling me to pray and care more intentionally?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Walking It Out",
+          "label": "This Week’s Advent Practice",
+          "blocks": [
+            {
+              "t": "p",
+              "text": "Choose one intentional practice of peace this week."
+            },
+            {
+              "t": "choose",
+              "id": "w4-practice",
+              "label": "My practice of peace this week",
+              "options": [
+                "Pray daily for peace in a particular place or situation",
+                "Learn more about an issue of injustice or suffering",
+                "Reach across a difference rather than retreat from it",
+                "Encourage someone engaged in the work of peace or justice",
+                "Refuse language that dehumanizes another person",
+                "Perform an act of mercy or compassion",
+                "Look for one way to become a peacemaker in my community"
+              ],
+              "other": "Take another step toward peace"
+            }
+          ]
+        },
+        {
+          "title": "At the End of the Week",
+          "blocks": [
+            {
+              "t": "mychoice",
+              "id": "w4-practice",
+              "label": "My practice of peace this week"
+            },
+            {
+              "t": "big",
+              "text": "What did peacemaking require of me?"
+            },
+            {
+              "t": "note",
+              "id": "w4-end",
+              "prompt": "Come back later this week and write here."
+            },
+            {
+              "t": "expand",
+              "title": "Remember",
+              "text": "The question is not simply, Did I pray for peace? The question is, Did I practice the peace for which I prayed?"
+            }
+          ]
+        },
+        {
+          "title": "Closing",
+          "blocks": [
+            {
+              "t": "verse",
+              "text": "Glory to God in the highest heaven, and on earth peace…",
+              "ref": "Luke 2:14"
+            },
+            {
+              "t": "prayer",
+              "text": "May God grant us the grace to practice the peace for which we pray."
+            },
+            {
+              "t": "p",
+              "text": "Amen."
+            },
+            {
+              "t": "end"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

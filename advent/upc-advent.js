@@ -63,7 +63,13 @@
     return b;
   }
   function str(v) { return typeof v === "string" ? v : ""; }
-  function validMeetUrl(u) { return typeof u === "string" && /^https:\/\/([\w-]+\.)*zoom\.us\/[^\s"<>]*$/.test(u); }
+  function validMeetUrl(u) {
+    if (typeof u !== "string" || !u) return false;
+    try {
+      var x = new URL(u);
+      return x.protocol === "https:" && /(^|\.)zoom\.us$/i.test(x.hostname);
+    } catch (e) { return false; }
+  }
 
   // ------------------------------------------------------------ styles
   function injectStyles() {
@@ -257,6 +263,7 @@
     body.appendChild(hero);
     // How the class meets (e.g. Zoom). Shown first so nobody thinks the study is only self-paced.
     var m = d.meeting;
+    if (m && typeof m === "object" && m.url && !validMeetUrl(m.url) && window.console) console.warn("upc-advent: meeting url rejected (must be an https zoom.us link)");
     if (m && typeof m === "object" && (m.when || validMeetUrl(m.url))) {
       var mb = el("div", "a-meet");
       if (m.when) mb.appendChild(el("p", "a-meet-when", str(m.when)));
@@ -558,7 +565,7 @@
       }
       case "circles": {
         var cw = el("div");
-        cw.appendChild(this.rings((b.items || []).length));
+        if (b.rings !== false) cw.appendChild(this.rings((b.items || []).length));
         (b.items || []).forEach(function (it, i) {
           var c = button("a-circle", null);
           c.setAttribute("aria-expanded", "false");
@@ -633,8 +640,10 @@
         var pick = this.pickText(b.id);
         if (!pick) return null;
         var mc = el("div", "a-key");
-        mc.appendChild(el("h3", null, "My act of peace this week"));
-        mc.appendChild(el("p", null, pick));
+        mc.appendChild(el("h3", null, str(b.label) || "My act of peace this week"));
+        // The reader's own words: shown on screen, never read aloud.
+        var mp = el("p", "a-mine", pick); mp.setAttribute("data-noread", "1");
+        mc.appendChild(mp);
         return mc;
       }
       case "end": {
@@ -708,7 +717,7 @@
               if (state.notes[it.id]) items.push([b.t === "circles" ? str(it.name) + ": " + str(it.q) : str(it.q), state.notes[it.id]]);
             });
           }
-          if (b.t === "choose" && self.pickText(b.id)) items.push(["My act of peace this week", self.pickText(b.id)]);
+          if (b.t === "choose" && self.pickText(b.id)) items.push([str(b.label) || "My act of peace this week", self.pickText(b.id)]);
         });
       });
       if (!items.length) return;
@@ -716,7 +725,8 @@
       list.appendChild(el("p", "a-label", str(w.number) + ": " + str(w.title)));
       items.forEach(function (it) {
         list.appendChild(el("h3", null, it[0]));
-        list.appendChild(el("p", null, it[1]));
+        var np = el("p", "a-mine", it[1]); np.setAttribute("data-noread", "1");
+        list.appendChild(np);
       });
     });
     if (!any) list.appendChild(el("p", null, "You have not written any notes yet. Your notes will appear here."));
