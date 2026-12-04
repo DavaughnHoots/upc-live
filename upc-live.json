@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-12-03",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -44,6 +44,10 @@
     ],
     "announcements": [
       {
+        "text": "Schedule change: This week's Contemporary Worship is tonight, Friday, December 4, at 7:30 pm, live on YouTube. It moved from Thursday.",
+        "expires": "2026-12-04"
+      },
+      {
         "text": "Adult Advent Study, Walking in the Way of Peace, begins tonight at 7:30 p.m. via Zoom. Study materials are available on the church website.",
         "expires": "2026-12-05"
       },
@@ -54,7 +58,15 @@
     ],
     "bulletin_url": null
   },
-  "events": [],
+  "events": [
+    {
+      "title": "Contemporary Worship (moved from Thursday)",
+      "date": "2026-12-04",
+      "time": "7:30 pm",
+      "where": "On YouTube",
+      "details": "This week only. Watch live at youtube.com/@UPCPlainfield/live"
+    }
+  ],
   "newsletters": [
     {
       "label": "December 2026",
