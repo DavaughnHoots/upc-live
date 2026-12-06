@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-06",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -36,37 +36,25 @@
     }
   ],
   "this_week": {
-    "date": "2026-11-29",
-    "title": "First Sunday of Advent",
+    "date": "2026-12-06",
+    "title": "Second Sunday of Advent",
     "scripture": [
-      "Isaiah 64:1-4",
-      "1 Corinthians 1:4-9"
+      "Isaiah 11:1-5",
+      "Isaiah 11:6-10"
     ],
     "announcements": [
       {
-        "text": "Schedule change: This week's Contemporary Worship is tonight, Friday, December 4, at 7:30 pm, live on YouTube. It moved from Thursday.",
-        "expires": "2026-12-04"
+        "text": "The 2026 Adult Advent study will be held tonight at 7:30 PM via Zoom. An interactive version of the study is available on the church website: www.upcplainfield.com.",
+        "expires": "2026-12-12"
       },
       {
-        "text": "Adult Advent Study, Walking in the Way of Peace, begins tonight at 7:30 p.m. via Zoom. Study materials are available on the church website.",
-        "expires": "2026-12-05"
-      },
-      {
-        "text": "The first Advent workshop will be held this coming Saturday from 11:00 a.m. to 1:30 p.m. in the Hansen Room.",
-        "expires": "2026-12-05"
+        "text": "Youth Advent workshops are held on Saturday morning from 11:00 AM to 1:00 PM.",
+        "expires": "2026-12-12"
       }
     ],
     "bulletin_url": null
   },
-  "events": [
-    {
-      "title": "Contemporary Worship (moved from Thursday)",
-      "date": "2026-12-04",
-      "time": "7:30 pm",
-      "where": "On YouTube",
-      "details": "This week only. Watch live at youtube.com/@UPCPlainfield/live"
-    }
-  ],
+  "events": [],
   "newsletters": [
     {
       "label": "December 2026",
