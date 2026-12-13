@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -36,20 +36,21 @@
     }
   ],
   "this_week": {
-    "date": "2026-12-06",
-    "title": "Second Sunday of Advent",
+    "date": "2026-12-13",
+    "title": "Third Sunday of Advent",
     "scripture": [
-      "Isaiah 11:1-5",
-      "Isaiah 11:6-10"
+      "1 Thessalonians 5:16-22",
+      "1 Thessalonians 5:23-24"
     ],
     "announcements": [
       {
-        "text": "The 2026 Adult Advent study will be held tonight at 7:30 PM via Zoom. An interactive version of the study is available on the church website: www.upcplainfield.com.",
-        "expires": "2026-12-12"
+        "text": "The Youth Advent Workshop services continue on Saturday at 11:00 AM.",
+        "expires": "2026-12-19"
       },
       {
-        "text": "Youth Advent workshops are held on Saturday morning from 11:00 AM to 1:00 PM.",
-        "expires": "2026-12-12"
+        "text": "On December 26, we will culminate our 2026 Youth Advent Workshops with a church-wide party from 11:00 AM to 1:30 in Friendship Hall.",
+        "date": "2026-12-26",
+        "expires": "2026-12-26"
       }
     ],
     "bulletin_url": null
