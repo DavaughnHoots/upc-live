@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "service_times": [
     {
       "label": "Sunday Worship",
@@ -36,21 +36,26 @@
     }
   ],
   "this_week": {
-    "date": "2026-12-13",
-    "title": "Third Sunday of Advent",
+    "date": "2026-12-20",
+    "title": "Fourth Sunday of Advent",
     "scripture": [
-      "1 Thessalonians 5:16-22",
-      "1 Thessalonians 5:23-24"
+      "Genesis 3:15",
+      "John 3:16-18"
     ],
     "announcements": [
       {
-        "text": "The Youth Advent Workshop services continue on Saturday at 11:00 AM.",
-        "expires": "2026-12-19"
+        "text": "Christmas Eve Service will begin at 7:00 P.M.",
+        "expires": "2026-12-26"
       },
       {
-        "text": "On December 26, we will culminate our 2026 Youth Advent Workshops with a church-wide party from 11:00 AM to 1:30 in Friendship Hall.",
+        "text": "The Youth Christmas Party will be held December 26 from 11:00 A.M. to 1:30 P.M. in Friendship Hall.",
         "date": "2026-12-26",
         "expires": "2026-12-26"
+      },
+      {
+        "text": "Watchnight Service will begin December 31 at 10:30 P.M. The formal service is scheduled to end at 12:30 A.M., followed by a small celebration including a meal.",
+        "date": "2026-12-31",
+        "expires": "2026-12-31"
       }
     ],
     "bulletin_url": null
