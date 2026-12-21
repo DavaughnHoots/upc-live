@@ -14,7 +14,11 @@
     {
       "label": "Sunday School",
       "when": "Sundays at 10:00 am",
-      "where": "Elementary, junior and senior high, in the rooms by the Church Office"
+      "where": "Elementary, junior and senior high, in the rooms by the Church Office",
+      "not_on": [
+        "2026-12-27",
+        "2027-01-03"
+      ]
     },
     {
       "label": "Contemporary Worship",
@@ -53,18 +57,32 @@
         "expires": "2026-12-26"
       },
       {
-        "text": "Watchnight Service will begin December 31 at 10:30 P.M. The formal service is scheduled to end at 12:30 A.M., followed by a small celebration including a meal.",
+        "text": "Watchnight Service will begin December 31 at 10:30 P.M. The formal service is scheduled to end at 12:30 A.M., followed by a small celebration including a meal. (The December newsletter says 11:00 P.M. The correct time is 10:30 P.M.)",
         "date": "2026-12-31",
         "expires": "2026-12-31"
+      },
+      {
+        "text": "No Sunday School on December 27 or January 3.",
+        "expires": "2027-01-03"
       }
     ],
     "bulletin_url": null
   },
-  "events": [],
+  "events": [
+    {
+      "title": "Watchnight Service",
+      "date": "2026-12-31",
+      "time": "10:30 pm",
+      "details": "The service ends about 12:30 am, followed by a small celebration with a meal.",
+      "note": "The December newsletter says 11:00 pm. The correct time is 10:30 pm."
+    }
+  ],
   "newsletters": [
     {
       "label": "December 2026",
-      "url": "newsletters/2026-12-News.pdf"
+      "url": "newsletters/2026-12-News.pdf",
+      "note": "Correction: Watchnight on December 31 is at 10:30 pm, not 11:00 pm.",
+      "note_expires": "2026-12-31"
     },
     {
       "label": "November 2026",

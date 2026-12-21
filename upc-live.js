@@ -76,6 +76,8 @@
       ".upc-live .upc-time{display:grid;grid-template-columns:minmax(9rem,12.5rem) 1fr auto;align-items:baseline;gap:.15rem 1rem;border-top:1px solid #e3e3e3;padding-top:.6rem}",
       ".upc-live .upc-time b{font-weight:600}",
       ".upc-live .upc-time span{opacity:.85}",
+      ".upc-live .upc-off{grid-column:1/-1;margin:.35rem 0 0;font-weight:700;font-size:1.1rem;color:#8a0000}",
+      ".upc-live .upc-note{margin:.6rem 0 0;font-weight:700;font-size:1.1rem;color:#8a0000}",
       ".upc-live a.upc-btn,.upc-live a.upc-btn:visited{display:inline-block;background:#0033a0;color:#fff!important;border-radius:300px;padding:.7em 1.9em;font-weight:500;font-size:.95rem;text-decoration:none!important;letter-spacing:.02em;margin:.5rem .5rem 0 0}",
       ".upc-live a.upc-btn:hover{opacity:.88}",
       ".upc-live a.upc-link,.upc-live a.upc-link:visited{color:#0033a0!important;text-decoration:none!important;font-weight:500}",
@@ -160,6 +162,17 @@
         row.appendChild(el("b", null, t.label));
         row.appendChild(el("span", null, t.when + (t.where ? " · " + t.where : "")));
         if (t.link) row.appendChild(link(t.link.text, t.link.url, "upc-link"));
+        // "not_on": ["YYYY-MM-DD", ...] lists Sundays (or other days) this item
+        // does not meet. Upcoming ones show as a plain, bold notice under the row.
+        var skips = (Array.isArray(t.not_on) ? t.not_on : []).map(parseDate).filter(function (d) { return d && d >= today(); });
+        if (skips.length) {
+          var off = skips.some(function (d) { return sameDay(d, sunday); });
+          var rest = skips.filter(function (d) { return !sameDay(d, sunday); }).map(longDate);
+          var said = rest.length < 3 ? rest.join(" or ") : rest.slice(0, -1).join(", ") + " or " + rest[rest.length - 1];
+          row.appendChild(el("p", "upc-off", off
+            ? "No " + t.label + " this Sunday, " + longDate(sunday) + "." + (rest.length ? " Also none on " + said + "." : "")
+            : "No " + t.label + " on " + said + "."));
+        }
         times.appendChild(row);
       });
       wrap.appendChild(times);
@@ -175,6 +188,8 @@
     wrap.appendChild(el("h3", "upc-h", "Newsletters"));
     wrap.appendChild(el("p", "upc-sub", "Download the latest newsletter to stay connected with our church family."));
     if (latest) wrap.appendChild(link("Read the " + latest.label + " newsletter", latest.url, "upc-btn"));
+    // A short correction for the latest newsletter ("note"), shown until "note_expires".
+    if (latest && latest.note && parseDate(latest.note_expires) && isUpcoming(latest.note_expires)) wrap.appendChild(el("p", "upc-note", latest.note));
     var grid = el("div", "upc-months");
     list.forEach(function (n) {
       if (n === latest) return;
@@ -210,6 +225,7 @@
       body.appendChild(el("p", null, when));
       if (e.where) body.appendChild(el("p", "upc-muted", e.where));
       if (e.details) body.appendChild(el("p", null, e.details));
+      if (e.note) body.appendChild(el("p", "upc-note", e.note));
       var flyer = safeUrl(e.flyer);
       if (flyer) {
         var a = link("", flyer);
