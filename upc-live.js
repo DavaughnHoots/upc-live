@@ -164,7 +164,7 @@
         if (t.link) row.appendChild(link(t.link.text, t.link.url, "upc-link"));
         // "not_on": ["YYYY-MM-DD", ...] lists Sundays (or other days) this item
         // does not meet. Upcoming ones show as a plain, bold notice under the row.
-        var skips = (t.not_on || []).map(parseDate).filter(function (d) { return d && d >= today(); });
+        var skips = (Array.isArray(t.not_on) ? t.not_on : []).map(parseDate).filter(function (d) { return d && d >= today(); });
         if (skips.length) {
           var off = skips.some(function (d) { return sameDay(d, sunday); });
           var rest = skips.filter(function (d) { return !sameDay(d, sunday); }).map(longDate);
@@ -189,7 +189,7 @@
     wrap.appendChild(el("p", "upc-sub", "Download the latest newsletter to stay connected with our church family."));
     if (latest) wrap.appendChild(link("Read the " + latest.label + " newsletter", latest.url, "upc-btn"));
     // A short correction for the latest newsletter ("note"), shown until "note_expires".
-    if (latest && latest.note && isUpcoming(latest.note_expires)) wrap.appendChild(el("p", "upc-note", latest.note));
+    if (latest && latest.note && parseDate(latest.note_expires) && isUpcoming(latest.note_expires)) wrap.appendChild(el("p", "upc-note", latest.note));
     var grid = el("div", "upc-months");
     list.forEach(function (n) {
       if (n === latest) return;
