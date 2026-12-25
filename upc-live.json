@@ -48,11 +48,7 @@
     ],
     "announcements": [
       {
-        "text": "Christmas Eve Service will begin at 7:00 P.M.",
-        "expires": "2026-12-26"
-      },
-      {
-        "text": "The Youth Christmas Party will be held December 26 from 11:00 A.M. to 1:30 P.M. in Friendship Hall.",
+        "text": "The Youth Christmas Party will be held December 26 from 11:00 A.M. to 1:00 P.M. in Friendship Hall. To be confirmed after the storm.",
         "date": "2026-12-26",
         "expires": "2026-12-26"
       },
@@ -133,5 +129,14 @@
     "date": "2026-12-20",
     "title": "Fourth Sunday of Advent",
     "video_url": "https://www.youtube.com/watch?v=HHFtvh1oXvc"
-  }
+  },
+  "special_services": [
+    {
+      "date": "2026-12-24",
+      "label": "Christmas Eve",
+      "title": "Love Has Come: God's Promise Fulfilled",
+      "video_url": "https://youtube.com/live/HJJqMYMC5SY",
+      "button": "Watch the Christmas Eve service"
+    }
+  ]
 }

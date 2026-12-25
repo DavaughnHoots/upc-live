@@ -127,6 +127,18 @@
 
     // Recording of the most recent Sunday service, shown from that day through
     // the following week (8 days), then it drops off until the next one is set.
+    // Special services (Christmas Eve and the like): each has its own button
+    // text and shows from its date through the next 7 days, like last_service.
+    (data.special_services || []).forEach(function (sp) {
+      var spDate = sp && parseDate(sp.date);
+      var spUrl = sp && /^https:\/\/(www\.)?youtube\.com\/(watch\?v=|live\/)[\w-]{11}$/.test(sp.video_url || "") ? sp.video_url : null;
+      var spAge = spDate ? Math.round((today() - spDate) / 864e5) : -1;
+      if (!spUrl || spAge < 0 || spAge > 7) return;
+      wrap.appendChild(el("p", "upc-label", sp.label || "Special service"));
+      wrap.appendChild(el("p", null, DAYS[spDate.getDay()] + ", " + longDate(spDate) + (sp.title ? " · " + sp.title : "")));
+      wrap.appendChild(link(sp.button || "Watch the recording", spUrl, "upc-btn"));
+    });
+
     var ls = data.last_service;
     var lsDate = ls && parseDate(ls.date);
     var lsUrl = ls && /^https:\/\/(www\.)?youtube\.com\/watch\?v=[\w-]{11}$/.test(ls.video_url || "") ? ls.video_url : null;
